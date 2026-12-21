@@ -27,7 +27,17 @@
 <label>Short Issue Description (Optional)<textarea name="issue" rows="2" placeholder="e.g. AC not cooling, water leakage, not spinning..."></textarea></label>
 <button class="submit">Confirm Visit Request</button>
 <p class="fine">Visit charge adjusted in final repair bill if you proceed. No Fix, No Fee. <a href="offer-terms.html">Offer Terms</a> • <a href="privacy-policy.html">Privacy Policy</a></p>
-</form></div></section><section class="pad alt" id="reviews"><div class="wrap center"><h2>Our Google Reviews</h2><p class="lead">See what customers say about us on Google, or share your own experience.</p><div class="cta"><a class="lg call" href="https://share.google/TP33dDhf8AQ30Reug" target="_blank" rel="noopener">View &amp; Write Google Reviews</a></div></div></section>
+</form></div></section><section class="pad alt" id="reviews"><div class="wrap center"><h2>Our Google Reviews</h2><p class="lead">See what customers say about us on Google, or share your own experience.</p><div id="rv" class="grid"></div>
+<script>
+/* Sirf asli Google reviews, jaise ke taise. Format: ["Naam", 5, "Review text"], */
+const REVIEWS=[
+];
+REVIEWS.slice(0,4).forEach(([n,r,t])=>{const d=document.createElement('div');d.className='card';
+const a=document.createElement('p');a.style.color='#F5A900';a.textContent='★'.repeat(r)+'☆'.repeat(5-r);
+const b=document.createElement('p');b.textContent=t;const c=document.createElement('h3');c.textContent=n;
+d.append(a,b,c);document.getElementById('rv').append(d)});
+</script>
+<div class="cta"><a class="lg call" href="https://share.google/TP33dDhf8AQ30Reug" target="_blank" rel="noopener">View &amp; Write Google Reviews</a></div></div></section>
 <section class="pad " ><div class="wrap"><h2>Frequently Asked Questions</h2><p class="lead">Quick answers before you book.</p><div class="faq"><details><summary>Is the ₹99 visit charge adjusted in the final bill?</summary><p>Yes. If you approve and complete the repair, the visit charge (₹99 in Vapi or ₹200 in Daman/Silvassa) is fully adjusted into your final repair bill.</p></details><details><summary>What does "No Fix, No Fee" mean?</summary><p>If our technician cannot fix the reported appliance issue, you do not pay the service charge for the repair attempt.</p></details><details><summary>Do you provide warranty on repairs?</summary><p>Warranty applies strictly to newly installed branded spare parts, subject to the respective part/manufacturer terms. General servicing, labor, gas refilling, and patched components do not carry a warranty.</p></details><details><summary>Are you an authorized service center?</summary><p>No. Aman Air Cool is an independent repair and maintenance service provider for major brands (LG, Samsung, Voltas, etc.) and is not affiliated with any specific manufacturer.</p></details></div></div></section><section class="final"><h2>Need an Appliance Fixed Today?</h2><p>Same-day slots available between 8:00 AM and 9:00 PM across Vapi, Daman, and Silvassa.</p><div class="cta"><a class="lg wa" href="https://wa.me/919586694208?text=Hi%20Aman%20Air%20Cool%2C%20I%20need%20appliance%20repair%20service." target="_blank" rel="noopener">Book on WhatsApp</a><a class="lg call" href="tel:+919586694208">Call Now</a></div></section><script>
 const f=document.getElementById('book');
 f.zone.onchange=()=>{document.getElementById('fee').textContent=f.zone.value?'Visit & diagnosis: ₹'+(f.zone.value==='Vapi'?99:200)+' (adjusted in final repair bill).':''};
