@@ -29,10 +29,28 @@
     <a href="contact.html">Contact Us</a>
   </nav>
   <div class="acts">
+    <button type="button" id="aacMenuBtn" class="menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
     <a class="sm call" href="tel:+919586694208">Call Now</a>
     <a class="sm wa" href="https://wa.me/919586694208?text=Hi%20Aman%20Air%20Cool%2C%20I%20need%20appliance%20repair%20service." target="_blank" rel="noopener">WhatsApp</a>
   </div>
 </header>
+<nav id="aacMobileNav" class="m-nav" aria-label="Mobile Menu">
+  <a href="index.html">Home</a>
+  <a href="index.html#services">All Services</a>
+  <a href="ac-repair.html" class="m-sub">&bull; AC Repair &amp; Service</a>
+  <a href="washing-machine-repair.html" class="m-sub">&bull; Washing Machine Repair</a>
+  <a href="fridge-repair.html" class="m-sub">&bull; Refrigerator (Fridge)</a>
+  <a href="water-cooler-repair.html" class="m-sub">&bull; Water Cooler Repair</a>
+  <a href="deep-freezer-repair.html" class="m-sub">&bull; Deep Freezer Repair</a>
+  <a href="amc.html">AMC Plans</a>
+  <a href="offices-shops.html">Offices &amp; Shops</a>
+  <a href="clinics-hotels.html">Clinics &amp; Hotels</a>
+  <a href="vapi.html" class="m-sub">&bull; Vapi (₹99 Visit)</a>
+  <a href="daman.html" class="m-sub">&bull; Daman (₹200 Visit)</a>
+  <a href="silvassa.html" class="m-sub">&bull; Silvassa (₹200 Visit)</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+</nav>
 <section class="hero"><div class="hgrid"><div>
 <div class="pill">&#9733; 4.8 Rated on Google (138+ Reviews) &bull; Local Vapi Team</div>
 <h1>About Aman Air Cool</h1>
@@ -89,6 +107,19 @@ if($('aacZone')){$('aacZone').onchange=e=>{const v=e.target.value;if($('aacZoneF
 if($('aacBookingForm')){$('aacBookingForm').onsubmit=e=>{e.preventDefault();
 const lead={name:$('aacName').value.trim(),phone:$('aacPhone').value.trim(),zone:$('aacZone').value,appliance:$('aacAppliance').value,issue:$('aacIssue').value.trim()||'Not specified'};
 sessionStorage.setItem('aac_last_lead',JSON.stringify(lead));location.href='thank-you.html'};}
+</script>
+<script>
+(function(){
+  const btn=document.getElementById('aacMenuBtn');
+  const nav=document.getElementById('aacMobileNav');
+  if(btn&&nav){
+    btn.addEventListener('click',function(){
+      const open=nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.innerHTML=open?'&#10005;':'&#9776;';
+    });
+  }
+})();
 </script>
 </body>
 </html>
