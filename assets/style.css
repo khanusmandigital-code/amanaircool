@@ -74,3 +74,11 @@ footer nav{margin:14px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:
   .bar a{flex:1;text-align:center;font-weight:700;padding:12px;border-radius:8px}
   body{padding-bottom:74px}
 }
+
+.lp-top{justify-content:center}
+@media(max-width:640px){
+  .bar{display:flex!important;position:fixed;bottom:0;left:0;right:0;z-index:1000;background:var(--n);padding:10px 12px;gap:10px;box-shadow:0 -2px 12px #0004}
+  .bar a{flex:1;text-align:center;font-weight:700;padding:12px;border-radius:8px}
+  .acts .wa{display:inline-flex}
+  body{padding-bottom:74px}
+}
