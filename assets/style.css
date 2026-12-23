@@ -65,3 +65,12 @@ footer nav{margin:14px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:
   .menu-btn{display:inline-flex;align-items:center;justify-content:center}
   .navlinks{display:none}
 }
+
+/* ---- Landing Page Clean Header & Mobile Sticky Bar ---- */
+.lp-top{justify-content:space-between}
+@media(max-width:640px){
+  .lp-top .acts .wa{display:inline-flex}
+  .bar{display:flex!important;position:fixed;bottom:0;left:0;right:0;z-index:1000;background:var(--n);padding:10px 12px;gap:10px;box-shadow:0 -2px 12px #0004}
+  .bar a{flex:1;text-align:center;font-weight:700;padding:12px;border-radius:8px}
+  body{padding-bottom:74px}
+}
